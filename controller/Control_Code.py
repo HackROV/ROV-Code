@@ -2,7 +2,7 @@ import pygame
 import socket
 import time
 # Network setup
-PI_IP = "10.0.0.9"  # Replace with your Pi's IP
+PI_IP = "10.0.0.9"  # Replace with your Pi's IP DO NOT COMMIT THIS CHANGE
 PI_PORT = 5005
 sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
 # Joystick setup
