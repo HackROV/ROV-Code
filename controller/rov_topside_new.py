@@ -56,7 +56,7 @@ def deadzone(v):
     return 0.0 if abs(v) < DEADZONE else v
 
 
-def mix(f, s, r, z):
+def mix(forward, strafe, turn, vertical):
     """Stick values -> thruster commands (1 = one full stick's worth).
 
     Positive command = corner thruster pushes the ROV forward,
@@ -68,12 +68,12 @@ def mix(f, s, r, z):
     Same approach as last year: add them up, then cap each thruster on its own.
     """
     return {
-        "FL": f - s + r,
-        "FR": f + s - r,
-        "RL": f + s + r,
-        "RR": f - s - r,
-        "V1": z,
-        "V2": z,
+        "FL": forward - strafe + turn,
+        "FR": forward + strafe - turn,
+        "RL": forward + strafe + turn,
+        "RR": forward - strafe - turn,
+        "V1": vertical,
+        "V2": vertical,
     }
 
 
