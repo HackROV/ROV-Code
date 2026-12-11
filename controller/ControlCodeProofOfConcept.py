@@ -2,7 +2,7 @@ import pygame
 import socket
 import time
 # Network setup
-PI_IP = "rovtest.local"  # Replace with your Pi's IP DO NOT COMMIT THIS CHANGE
+PI_IP = "rovtest.local"  # Replace with your Pi's IP DO NOT COMMIT THIS CHANGE - also we need to stop this from cycling at some point bcs otherwise a small glitch will exit all our code with errors which isn't good
 PI_PORT = 5005
 sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
 # Joystick setup
