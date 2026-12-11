@@ -10,7 +10,7 @@ if not pi.connected:
     print("Failed to connect to pigpio daemon.")
     exit()
 
-motor_pins = [29,31,33,35,37,40]  # FL, FR, RL, RR, V1, V2
+motor_pins = [5, 6, 13, 19, 26, 21]  # FL, FR, RL, RR, V1, V2
 
 all_pins = motor_pins
 
