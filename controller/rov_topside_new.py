@@ -25,7 +25,7 @@ Claw controls are not handled yet.
 import socket, sys, time
 import pygame
 
-PI_IP = "10.0.0.9"   # Replace with your Pi's IP DO NOT COMMIT THIS CHANGE
+PI_IP = "rovtest.local"   # Replace with your Pi's IP DO NOT COMMIT THIS CHANGE
 PI_PORT = 5005
 SEND_HZ = 50
 
